@@ -1643,7 +1643,7 @@ window.PREPBASE_SKILL_STATS = {
   "companyStatsMeta": {
     "totalCompanies": 88,
     "limit": 500,
-    "generatedAt": "2026-11-28T22:45:38.419Z"
+    "generatedAt": "2026-11-29T04:38:51.505Z"
   },
   "skills": [
     {
@@ -14371,9 +14371,9 @@ window.PREPBASE_SKILL_STATS = {
   ],
   "parserPostprocess": {
     "name": "rebuild-company-stats",
-    "generatedAt": "2026-11-28T22:45:38.419Z",
+    "generatedAt": "2026-11-29T04:38:51.505Z",
     "source": "vacancies + hh search html",
-    "enrichedVacancies": 693,
+    "enrichedVacancies": 0,
     "skippedUnknownCompanies": 732
   }
 };
